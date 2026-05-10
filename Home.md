@@ -66,7 +66,7 @@ Button("Info") {
 }
 ```
 
-> Current implementation delegates to `sheet(isPresented:content:)`
+> replaces `.popover(isPresented: $showSheet) {}`
 
 ### `fullScreenCover`
 

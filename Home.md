@@ -49,6 +49,8 @@ Button("Show") {
 }
 ```
 
+> replaces `.sheet(isPresented: $showSheet) {}`
+
 ### `popover`
 
 Short binding-first popover helper

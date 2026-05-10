@@ -36,6 +36,8 @@ Button("Save") {
 .hapticOn(saveCount, as: .success)
 ```
 
+> Replaces `.sensoryFeedback(sensoryFeedback, trigger: trigger)` & adds `disabled` param
+
 ### `sheet`
 
 Short binding-first sheet helper

@@ -31,9 +31,9 @@ Triggers sensory feedback when a value changes
 
 ```swift
 Button("Save") {
-    saveCount += 1
+    count += 1
 }
-.hapticOn(saveCount, as: .success)
+.hapticOn(count, as: .success)
 ```
 
 > Replaces `.sensoryFeedback(sensoryFeedback, trigger: trigger)` & adds `disabled` param
@@ -62,7 +62,7 @@ Button("Info") {
     showPopover = true
 }
 .popover($showPopover) {
-    Text("Popover Content")
+    Text("Content")
 }
 ```
 
@@ -77,7 +77,7 @@ Button("Open") {
     showFullScreen = true
 }
 .fullScreenCover($showFullScreen) {
-    Text("Full Screen")
+    Text("Content")
 }
 ```
 
@@ -118,6 +118,8 @@ VStack {
         .tertiary()
 }
 ```
+
+> Replaces `.foregroundStyle(.secondary)` & `.foregroundStyle(.tertiary)`
 
 ### `redacted`
 

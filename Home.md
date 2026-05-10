@@ -6,7 +6,7 @@ Limits text length while typing
 
 ```swift
 TextField("Name", text: $name)
-    .limitInputLength($name, length: 24)
+    .limitInputLength($name, length: 32)
 ```
 
 ### `onFirstAppear`

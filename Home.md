@@ -40,7 +40,7 @@ Button("Save") {
 
 ### `sheet`
 
-Short binding-first sheet helper
+Presents a sheet
 
 ```swift
 Button("Show") {
@@ -55,7 +55,7 @@ Button("Show") {
 
 ### `popover`
 
-Short binding-first popover helper
+Presents a popover
 
 ```swift
 Button("Info") {
@@ -70,7 +70,7 @@ Button("Info") {
 
 ### `fullScreenCover`
 
-Short binding-first full-screen cover helper
+Presents a full screen cover
 
 ```swift
 Button("Open") {
@@ -83,7 +83,7 @@ Button("Open") {
 
 ### `inspector`
 
-Short binding-first inspector helper
+Presents an inspector (similar to sheet)
 
 ```swift
 Text("Details")
@@ -94,7 +94,7 @@ Text("Details")
 
 ### `refreshableTask`
 
-Uses one async action for initial load and pull to refresh
+Runs an async operation on view initialization & when pulling to refresh
 
 ```swift
 List(items, id: \.self) {
@@ -107,7 +107,7 @@ List(items, id: \.self) {
 
 ### `secondary` and `tertiary`
 
-Applies secondary or tertiary foreground styling
+Foreground styles
 
 ```swift
 VStack {
@@ -123,7 +123,7 @@ VStack {
 
 ### `redacted`
 
-Applies placeholder redaction when a Boolean is true
+Applies placeholder redaction
 
 ```swift
 Text("Loading")
@@ -191,6 +191,8 @@ Image(systemName: "arrow.clockwise")
     .rotate(45)
 ```
 
+> Replaces `.rotationEffect(_:)`
+
 ### `enableSelection`
 
 Enables text selection where supported
@@ -202,7 +204,7 @@ Text(logOutput)
 
 ### `detectOrientation`
 
-Updates a binding when device orientation changes on iOS
+Updates a binding when device orientation changes on iOS & iPadOS
 
 ```swift
 ContentView()
@@ -220,7 +222,7 @@ Text(message)
 
 ### `help`
 
-Adds help text from a URL
+Adds help text presented when hovering a view
 
 ```swift
 if let website = URL(string: "https://screch.app") {
@@ -268,7 +270,7 @@ TabView {
 
 ### `darkSchemePreferred` and `lightSchemePreferred`
 
-Short helpers for preferred color scheme
+Force a specific color scheme
 
 ```swift
 PreviewView()
@@ -277,7 +279,7 @@ PreviewView()
 
 ### `appStoreOverlay`
 
-Presents a StoreKit app overlay on iOS and visionOS
+Presents a StoreKit app overlay on iOS, iPadOS & visionOS
 
 ```swift
 Button("Show App") {

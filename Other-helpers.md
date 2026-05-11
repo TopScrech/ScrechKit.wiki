@@ -61,7 +61,7 @@ openInFinderOrCreate(folderPath)
 
 ### `grantAchievement`
 
-Reports a Game Center achievement outside debug builds
+Reports a Game Center achievement, works only in release builds
 
 ```swift
 grantAchievement("finished_first_workout")

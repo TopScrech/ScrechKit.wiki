@@ -1,1 +1,1 @@
-# Contents
+Welcome to ScrechKit wiki!

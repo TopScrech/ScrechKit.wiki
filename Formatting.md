@@ -1,6 +1,6 @@
 ### `formatBytes` and `formatMegaBytes`
 
-Formats byte values as readable file sizes
+Formats byte values as readable & localized file sizes
 
 ```swift
 Text(formatBytes(1536))
